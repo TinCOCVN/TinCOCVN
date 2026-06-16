@@ -45,3 +45,28 @@ body {
             font-weight: bold;
             border-radius: 5px;
         }
+
+        /* --- CSS CHO THANH ĐIỀU HƯỚNG (NAVBAR) --- */
+        .navbar {
+            background-color: #1f2937; /* Màu xám đen tối màu */
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            padding: 10px 20px;
+            margin: 0 5px;
+            border-radius: 8px;
+            transition: background-color 0.2s; /* Hiệu ứng chuyển màu mượt mà */
+        }
+
+        /* Đổi màu nền của nút khi di chuột vào */
+        .navbar a:hover {
+            background-color: #3b82f6; /* Xanh dương sáng */
+        }
