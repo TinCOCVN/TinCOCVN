@@ -70,3 +70,10 @@ body {
         .navbar a:hover {
             background-color: #3b82f6; /* Xanh dương sáng */
         }
+
+        /* Giao diện cho menu của trang đang hiển thị */
+        .navbar a.active {
+            background-color: #3b82f6; /* Cố định màu nền xanh dương sáng */
+            border-bottom: 3px solid #ffffff; /* Thêm gạch chân màu trắng cho cứng cáp */
+            cursor: default; /* Bỏ hình bàn tay khi trỏ chuột vào vì đã ở trang này rồi */
+        }
