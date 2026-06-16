@@ -1,0 +1,47 @@
+body {
+            font-family: Arial, sans-serif;
+            background-color: #e2e8f0; 
+            text-align: center;
+        }
+        
+        /* -- CSS MỚI: Định dạng cho vùng chứa toàn bộ các thẻ -- */
+        .base-gallery {
+            display: grid;
+            /* Phép thuật của Grid: Tự động chia cột linh hoạt, mỗi cột rộng tối thiểu 300px */
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 20px; /* Khoảng cách giữa các thẻ base */
+            padding: 20px;
+            max-width: 1200px; /* Chiều rộng tối đa của toàn bộ danh sách */
+            margin: 0 auto; /* Căn giữa danh sách vào giữa màn hình */
+        }
+
+        /* Định dạng cho thẻ chứa Base (Đã xóa width và margin) */
+        .base-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+            /* Thêm hiệu ứng nổi lên một chút khi di chuột vào */
+            transition: transform 0.2s; 
+        }
+
+        /* Hiệu ứng khi di chuột (hover) vào thẻ */
+        .base-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .base-card img {
+            width: 100%; 
+            border-radius: 8px;
+        }
+
+        .copy-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #10b981; 
+            color: white;
+            text-decoration: none; 
+            font-weight: bold;
+            border-radius: 5px;
+        }
