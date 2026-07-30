@@ -8,7 +8,7 @@ const basesData = [
     {
         name: "Town Hall 9 - War/Trophy Base",
         image: "images/th9_war_trophybase.jpg", 
-        link: "https://link.clashofclans.com/vi?action=OpenLayout&id=TH9%3AHV%3AAAAAUwAAAAH64h0JJbxYm2OY_9tL_SC9"
+        link: "https://link.clashofclans.com/vi?action=OpenLayout&id=TH9%3AHV%3AAAAAUwAAAAH64kn8nE-LzCAPl-1CwVe7"
     },
 ];
 
