@@ -1,20 +1,15 @@
 // 1. Tạo một mảng các đối tượng chứa thông tin của từng base
 const basesData = [
     {
-        name: "Town Hall 5 - War Base",
-        image: "images/th5-base.png",
-        link: "https://link.clashofclans.com/vi?action=OpenLayout&id=TH13%3AHV%3AAAAAMwAAAAKF-SlL19i8cDdHcGTXXBp1"
+        name: "Town Hall 9 - Farm Base",
+        image: "images/th9_farmbase.jpg",
+        link: "https://link.clashofclans.com/vi?action=OpenLayout&id=TH9%3AHV%3AAAAAUwAAAAH64gPnJRnLqR_FbkTKUZgZ"
     },
     {
-        name: "Town Hall 6 - Farm Base",
-        image: "images/th5-base.png", // Bạn có thể thay tên ảnh khác nếu có
-        link: "https://link.clashofclans.com/vi?action=OpenLayout&id=TH13%3AHV%3AAAAAMwAAAAKF-SlL19i8cDdHcGTXXBp1"
+        name: "Town Hall 9 - War/Trophy Base",
+        image: "images/th9_war_trophybase.jpg", 
+        link: "https://link.clashofclans.com/vi?action=OpenLayout&id=TH9%3AHV%3AAAAAUwAAAAH64h0JJbxYm2OY_9tL_SC9"
     },
-    {
-        name: "Town Hall 7 - Trophy Base",
-        image: "images/th5-base.png", 
-        link: "https://link.clashofclans.com/vi?action=OpenLayout&id=TH13%3AHV%3AAAAAMwAAAAKF-SlL19i8cDdHcGTXXBp1"
-    }
 ];
 
 // Hàm mở trực tiếp link base sang tab mới
